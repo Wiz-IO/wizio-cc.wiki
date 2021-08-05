@@ -1,5 +1,4 @@
-Welcome to the wizio-cc wiki!
-(WIKI will be updated later)
+Welcome to the wizio-cc wiki ( the WIKI will be updated later, now is basic "help" )
 
 # Install from "zero"
 * Install VSCode
