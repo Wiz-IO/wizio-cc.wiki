@@ -8,6 +8,8 @@ Welcome to the wizio-cc wiki ( the WIKI will be updated later, now is basic "hel
 * * paste https://github.com/Wiz-IO/wizio-cc
 * * INSTALL
 
+NOTE: The platform is installed from here ( GIT ), so, If I make changes, you need [re-install platform](https://github.com/Wiz-IO/wizio-cc#uninstall--fast---re-install--do-this-and-install-again-) with news
+
 # Create Project
 SDK or Arduino - **New Project**
 
