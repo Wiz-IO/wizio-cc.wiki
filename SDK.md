@@ -1,6 +1,6 @@
 # Create SDK Project 
 
-SDK is only HAL layer - driverlib
+SDK is only HAL layer - **driverlib**
 
 PlatformIO -> Home -> New
 
