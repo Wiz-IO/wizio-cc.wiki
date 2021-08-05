@@ -20,6 +20,6 @@ PlatformIO -> Home -> New
 Click BUILD and you will have basic project ( from template )
 
 # Upload / Debug
-The platform will support J-LINK - soon... ( need to change SEGGER driver )
+The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER driver )
 
-For now - Open SEGGER J-FLASH, load HEX, clear, update, run...
+**For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
