@@ -26,3 +26,25 @@ The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER dri
 
 **For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
 [youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
+
+# Project INI
+```ini
+[env:CC2652]
+platform = wizio-cc
+board = CC2652
+framework = sdk
+
+monitor_port = COM34
+monitor_speed = 115200
+
+;board_build.linker = $PROJECT_DIR/custom.ld ; change default SDK linker script
+
+build_flags = ; look PlatformIO documentation
+    ;-D some key
+    ;-l some lib
+```
+
+[PlatformIO Documentation](https://docs.platformio.org/en/latest/projectconf/section_env_build.html)
+
+# Arduino IDE
+later....
