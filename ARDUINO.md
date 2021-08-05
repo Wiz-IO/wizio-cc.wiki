@@ -17,3 +17,16 @@ framework = arduino
 monitor_port = COM34
 monitor_speed = 115200
 ```
+
+# Upload / Debug
+The platform will support J-LINK + OpenOCD - soon...
+
+**For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
+[youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
+
+# NOTES & TODO
+Arduino memory use custom heap, source code form FreeRTOS [heap_4.c](https://github.com/Wiz-IO/framework-wizio-cc/blob/main/arduino/cores/CC2652/arduino_heap_4.c), The heap size is rest of RAM
+
+Basic support [GPIO, UART](https://github.com/Wiz-IO/examples-wizio-cc/blob/main/arduino/hello-world/src/main.cpp), SPI, I2C
+
+RF - I currently have very little information on HOW it works. [Here is basic code for experiments](https://github.com/Wiz-IO/framework-wizio-cc/tree/main/arduino/libraries/CC2652/RF)
