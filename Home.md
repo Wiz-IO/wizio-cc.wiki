@@ -14,12 +14,13 @@ SDK or Arduino - **New Project**
 
 PlatformIO -> Home -> New
 
-* Enter Project Name - 
-* Board search 'CC2652' boards - 
-* Select SDK or Arduino(is not ready yet, soon...)
+* Enter Project Name
+* Board search 'CC2652' boards
+* Select SDK or Arduino ( is not ready yet, soon...)
 Click BUILD and you will have basic project ( from template )
 
 # Upload / Debug
 The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER driver )
 
 **For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
+[youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
