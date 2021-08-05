@@ -18,7 +18,8 @@ PlatformIO -> Home -> New
 * Enter Project Name
 * Board search 'CC2652' boards
 * Select SDK or Arduino ( is not ready yet, soon...)
-Click BUILD and you will have basic project ( from template )
+* CREATE
+* now, Click BUILD and you will have basic project ( from template )
 
 # Upload / Debug
 The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER driver )
