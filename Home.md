@@ -17,7 +17,7 @@ PlatformIO -> Home -> New
 
 * Enter Project Name
 * Board search 'CC2652' boards
-* Select SDK or Arduino ( is not ready yet, soon...)
+* Select SDK or Arduino
 * CREATE
 * now, Click BUILD and you will have basic project ( from template )
 
@@ -51,5 +51,4 @@ build_flags = ; look PlatformIO documentation
 
 [PlatformIO Documentation](https://docs.platformio.org/en/latest/projectconf/section_env_build.html)
 
-# Arduino IDE
-later....
+# Port for Arduino IDE - later....
