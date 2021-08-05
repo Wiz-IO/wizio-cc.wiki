@@ -1,7 +1,7 @@
 Welcome to the wizio-cc wiki!
 (WIKI will be updated later)
 
-# from "zero"
+# Install from "zero"
 * Install VSCode
 * [Install PlatfromIO](https://platformio.org/install) ( and [git](https://git-scm.com/downloads) )
 * Install this platform:
