@@ -21,6 +21,8 @@ PlatformIO -> Home -> New
 * CREATE
 * now, Click BUILD and you will have basic project ( from template )
 
+NOTE: SDK framework can support basic C++ ... need linker script, __init_arrays() parts and memory support ... just rename main.c to main.cpp 
+
 # Upload / Debug
 The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER driver )
 
@@ -40,8 +42,9 @@ monitor_speed = 115200
 ;board_build.linker = $PROJECT_DIR/custom.ld ; change default SDK linker script
 
 build_flags = ; look PlatformIO documentation
-    ;-D some key
-    ;-l some lib
+    ;-D some_key
+    ;-l some_lib
+    ;-L ... etc
 ```
 
 [PlatformIO Documentation](https://docs.platformio.org/en/latest/projectconf/section_env_build.html)
