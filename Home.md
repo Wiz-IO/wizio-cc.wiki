@@ -28,7 +28,8 @@ just rename main.c to main.cpp
 # Upload / Debug
 The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER driver )
 
-**For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
+**For now - Open SEGGER J-FLASH, load HEX, Clear[F4], Update[F6], Run[F9]**
+
 [youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
 
 **JTAG** - GND, TDO, TDI, TMS, TCK
