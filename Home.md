@@ -10,3 +10,9 @@ Welcome to the wizio-cc wiki!
 * * INSTALL
 
 # Create Project
+SDK or Arduino - New Project
+
+PlatformIO -> Home -> New
+
+* Enter Project Name - Board search 'CC2652' boards - Select SDK or Arduino(is not ready yet, soon...)
+* Click BUILD and you will have basic project ( from template )
