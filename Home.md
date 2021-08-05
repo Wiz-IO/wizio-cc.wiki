@@ -31,7 +31,7 @@ The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER dri
 **For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
 [youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
 
-**JTAG** GND, TDO, TDI, TMS, TCK
+**JTAG** - GND, TDO, TDI, TMS, TCK
 
 # Project INI
 ```ini
