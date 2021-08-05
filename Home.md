@@ -36,7 +36,7 @@ HEX file exist in PIO-PROJECT-PATH/Projects/PROJECT-NAME/.pio/build
 
 **JTAG** - GND, TDO, TDI, TMS, TCK
 
-NOTE: Can support internal boot-loader - later...
+NOTE: Can support internal ROM serial boot-loader - later...
 
 # Project INI
 ```ini
