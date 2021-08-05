@@ -33,6 +33,8 @@ The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER dri
 
 **JTAG** - GND, TDO, TDI, TMS, TCK
 
+NOTE: Can support internal boot-loader - later...
+
 # Project INI
 ```ini
 [env:CC2652]
