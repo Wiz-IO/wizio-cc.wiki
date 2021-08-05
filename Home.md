@@ -21,7 +21,9 @@ PlatformIO -> Home -> New
 * CREATE
 * now, Click BUILD and you will have basic project ( from template )
 
-NOTE: SDK framework can support basic C++ ... need linker script, __init_arrays() parts and memory support ... just rename main.c to main.cpp 
+NOTE: SDK framework can support basic C++ ... need linker script, __init_arrays() parts and memory support ... 
+
+just rename main.c to main.cpp 
 
 # Upload / Debug
 The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER driver )
