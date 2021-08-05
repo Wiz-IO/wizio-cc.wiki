@@ -30,6 +30,8 @@ The platform will support J-LINK + OpenOCD - soon... ( need to change SEGGER dri
 
 **For now - Open SEGGER J-FLASH, load HEX, Clear[F4], Update[F6], Run[F9]**
 
+HEX file exist in PIO-PROJECT-PATH/Projects/PROJECT-NAME/.pio/build
+
 [youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
 
 **JTAG** - GND, TDO, TDI, TMS, TCK
