@@ -6,5 +6,5 @@ from "zero"
 * [Install PlatfromIO](https://platformio.org/install) ( and [git](https://git-scm.com/downloads) )
 * Install this platform:
 * * PlatformIO Home > Platforms > Advanced Installation
-* * paste https://github.com/Wiz-IO/wizio-pico
+* * paste https://github.com/Wiz-IO/wizio-cc
 * * INSTALL
