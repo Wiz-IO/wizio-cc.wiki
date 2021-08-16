@@ -17,6 +17,7 @@ framework = arduino
 monitor_port = COM34
 monitor_speed = 115200
 build_flags = 
+    ;-D FLAG
     ;-L $PROJECT_DIR/lib/
     ;-l libSome
 ```
