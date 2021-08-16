@@ -38,7 +38,7 @@ HEX file exist in PIO-PROJECT-PATH/Projects/PROJECT-NAME/.pio/build
 
 NOTE: Can support internal ROM serial boot-loader - later...
 
-NOTE: Upload temporarily
+NOTE: Upload temporarily solution
 * [ Windows ] move JLinkARM.dll to C:/Windows ... click [ PIO Upload ]
 * [ Linux ] https://github.com/square/pylink/tree/master#on-linux  ... click [ PIO Upload ]
 
