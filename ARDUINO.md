@@ -24,12 +24,12 @@ build_flags =
 
 # Upload / Debug
 The platform will support J-LINK + OpenOCD - soon...
-
+**For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
 NOTE: Upload temporarily solution
 * [ Windows ] move JLinkARM.dll to C:/Windows ... click [ PIO Upload ]
 * [ Linux ] https://github.com/square/pylink/tree/master#on-linux  ... click [ PIO Upload ]
 
-**For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
+
 [youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
 
 # NOTES & TODO
