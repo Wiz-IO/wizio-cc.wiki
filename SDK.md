@@ -30,5 +30,10 @@ build_flags = ; look PlatformIO documentation
 # Upload / Debug
 The platform will support J-LINK + OpenOCD - soon...
 
+NOTE: Upload temporarily solution
+* [ on Windows ] copy JLinkARM.dll to C:/Windows ... click [ PIO Upload ]
+* [ on Linux   ] https://github.com/square/pylink#on-linux [ PIO Upload ]
+* [ on Mac     ] https://github.com/square/pylink#on-mac [ PIO Upload ]
+
 **For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
 [youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
