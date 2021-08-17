@@ -28,8 +28,9 @@ The platform will support J-LINK + OpenOCD - soon...
 **For now - Open SEGGER J-FLASH, load HEX, clear, update, run**
 
 NOTE: Upload temporarily solution
-* [ Windows ] copy JLinkARM.dll to C:/Windows ... click [ PIO Upload ]
-* [ Linux ] cp libjlinkarm.so /usr/local/lib/ ... click [ PIO Upload ]
+* [ on Windows ] copy JLinkARM.dll to C:/Windows ... click [ PIO Upload ]
+* [ on Linux   ] https://github.com/square/pylink#on-linux [ PIO Upload ]
+* [ on Mac     ] https://github.com/square/pylink#on-mac [ PIO Upload ]
 
 
 [youtube demo](https://www.youtube.com/watch?v=GS83TT35M40)
