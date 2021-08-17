@@ -40,7 +40,8 @@ NOTE: Can support internal ROM serial boot-loader - later...
 
 NOTE: Upload temporarily solution
 * [ on Windows ] copy JLinkARM.dll to C:/Windows ... click [ PIO Upload ]
-* [ on Linux ] cp libjlinkarm.so /usr/local/lib/ ... click [ PIO Upload ]
+* [ on Linux   ] https://github.com/square/pylink#on-linux [ PIO Upload ]
+* [ on Mac     ] https://github.com/square/pylink#on-mac [ PIO Upload ]
 
 # Project INI
 ```ini
