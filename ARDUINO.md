@@ -20,6 +20,8 @@ build_flags =
     ;-D FLAG
     ;-L $PROJECT_DIR/lib/
     ;-l libSome
+
+board_build.freertos = enable ; FreeRTOS
 ```
 
 # Upload / Debug
