@@ -42,4 +42,3 @@ Arduino memory use custom heap, source code form FreeRTOS [heap_4.c](https://git
 
 Basic support [GPIO, UART](https://github.com/Wiz-IO/examples-wizio-cc/blob/main/arduino/hello-world/src/main.cpp), SPI, I2C
 
-RF - I currently have very little information on HOW it works. [Here is basic code for experiments](https://github.com/Wiz-IO/framework-wizio-cc/tree/main/arduino/libraries/CC2652/RF)
