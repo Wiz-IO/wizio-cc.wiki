@@ -14,7 +14,7 @@ PlatformIO -> Home -> New
 [env:CC2652]
 platform = wizio-cc
 board = CC2652
-framework = sdk
+framework = baremetal
 
 monitor_port = COM34
 monitor_speed = 115200
